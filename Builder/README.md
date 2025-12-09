@@ -11,3 +11,5 @@ This project demonstrates the Builder Design Pattern in PHP.
 ## How to run
 1. Install dependencies:
 ```composer dump-autoload ```
+2. Run:
+```php -S localhost:8000 -t public```
