@@ -1,0 +1,9 @@
+{
+    "name": "mustafa/builder-pattern",
+    "autoload": {
+        "psr-4": {
+            "App\\": "src/"
+        }
+    },
+    "require": {}
+}
