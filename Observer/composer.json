@@ -1,0 +1,9 @@
+{
+    "name": "mustafa/observer-pattern",
+    "autoload": {
+        "psr-4": {
+            "App\\": "src/"
+        }
+    },
+    "require": {}
+}
